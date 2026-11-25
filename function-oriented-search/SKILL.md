@@ -43,7 +43,7 @@ is the one on the website.
 ### TRIZ Effects Database (TRIZ Consulting Group)
 URL: https://www.triz-consulting.de/EffectsDatabase/
 
-Own database, CC BY 4.0, bilingual (German and English), free and without sign-up. Every cell
+Own database, MIT License, bilingual (German and English), free and without sign-up. Every cell
 is directly linkable, so you can hand the user a link instead of click instructions:
 
 - Function query: `https://www.triz-consulting.de/EffectsDatabase/#cell=heat|liquid`
