@@ -1,40 +1,42 @@
-# TRIZ Skills
+# TRIZ Skills – MCP Server
 
-TRIZ methodology skills for use with Claude and ChatGPT via MCP Server.
+TRIZ methodology skills for Claude, ChatGPT and any other AI tool that supports MCP, served by an n8n MCP server.
 
-Each skill folder contains a `SKILL.md` with the methodology guide, and optionally a `references/` folder with supporting material (matrices, principles, examples).
+> **The skills are maintained in [truinorva/triz-skills](https://github.com/truinorva/triz-skills).**
+> That repository is a plugin marketplace for Claude and ChatGPT and the single source for the skill content. The MCP server below loads each skill from there at call time, so every change merged into its `main` branch reaches MCP users immediately.
+>
+> Please send changes to a skill to [truinorva/triz-skills](https://github.com/truinorva/triz-skills) as a pull request, not to this repository.
 
-## Available Skills
+## Which way to use the skills
 
-| Folder | Description |
+| You use … | Recommended |
 |---|---|
-| `76-standard-solutions` | 76 Standard Solutions |
-| `business-function-analysis` | Business Function Analysis |
-| `cause-effect-chain-analysis` | Cause-Effect Chain Analysis |
-| `contradiction-solver` | Contradiction Solver (Altshuller Matrix + Matrix 2003) |
-| `derivative-resources` | Derivative Resources |
-| `feature-transfer` | Feature Transfer |
-| `function-analysis` | Function Analysis |
-| `function-analysis-advanced` | Advanced Function Analysis |
-| `function-interaction-analysis` | Function Interaction Analysis |
-| `function-oriented-search` | Function-Oriented Search |
-| `ideality` | Ideality |
-| `innovation-checklist` | Innovation Checklist |
-| `interactive-trimming` | Interactive Trimming |
-| `mpv-analysis` | MPV Discovery (Main Parameters of Value) |
-| `patent-analyzer` | Patent Analyzer |
-| `perception-mapping` | Perception Mapping |
-| `physical-contradictions` | Physical Contradictions |
-| `problem-operator` | Problem Operator (Problem-Oriented Nine Screen Approach) |
-| `resource-analysis` | Resource Analysis |
-| `root-cause-analysis` | Root Cause Analysis |
-| `root-conflict-analysis` | Root Conflict Analysis (RCA+) |
-| `smart-little-people` | Smart Little People |
-| `solutions-at-system-levels` | Solutions at System Levels |
-| `sustainability-assessment` | Sustainability Assessment |
-| `system-description` | System Description |
-| `system-operator` | System Operator (Multi-Screen Diagram) |
-| `trimming` | Trimming |
+| Claude Code, Claude Desktop, claude.ai or ChatGPT with plugin support | Install the plugins from the marketplace [truinorva/triz-skills](https://github.com/truinorva/triz-skills): the skills run locally and load only what they need. |
+| Any other AI tool with MCP support, or a client where you cannot install plugins | Connect the MCP server below. |
+
+In Claude Code, installing from the marketplace takes two commands:
+
+```
+/plugin marketplace add truinorva/triz-skills
+/plugin install technical-triz@triz-skills
+```
+
+(`business-triz@triz-skills` adds the Business-TRIZ skills.)
+
+## What is still maintained in this repository
+
+Two skills are MCP-specific and are still loaded from this repository, because only these versions use what the server does on top of the plain skill:
+
+| Folder | What the MCP server adds |
+|---|---|
+| `contradiction-solver` | Looks up the Altshuller Matrix and Matrix 2003 on the server and ranks the inventive principles (second call with `improving_indices` / `worsening_indices`). |
+| `function-oriented-search` | Loads the current query vocabulary of the TRIZ Effects Database live from triz-consulting.de. |
+
+All other skill folders in this repository are **no longer maintained**. They are kept only so that old links keep working; the current versions are in [truinorva/triz-skills](https://github.com/truinorva/triz-skills).
+
+## Available tools
+
+The MCP server offers 27 tools, one per skill (`triz_function_analysis`, `triz_system_operator`, `triz_76_standard_solutions`, …). For the list of skills and what each one does, see the [skill overview in truinorva/triz-skills](https://github.com/truinorva/triz-skills#readme).
 
 ## MCP Server Setup
 
@@ -135,3 +137,4 @@ Just ask naturally — Claude selects the right skill automatically:
 
 Copyright (c) 2026 Robert Adunka. Based on original TRIZ methodology prompts by Jens Träger.
 Licensed under the MIT License — see [LICENSE](LICENSE) in the repository root.
+The skills served from [truinorva/triz-skills](https://github.com/truinorva/triz-skills) carry the license notice of that repository.
