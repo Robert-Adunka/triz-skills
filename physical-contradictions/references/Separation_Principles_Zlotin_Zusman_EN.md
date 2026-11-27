@@ -25,15 +25,15 @@ requirements, and one involving the transition of the system to something else.
 
 | # | Contradiction solution route | Inventive Principles used to tackle this type of contradiction (in the order given by the source) |
 |---|---|---|
-| 1 | **Separation in Space** | #1 Segmentation · #2 Taking out (Separation) · #3 Local Quality · #17 Another Dimension (Transition to Another Dimension) · #13 Other Way Around (The Other Way Around) · #14 Curvature (Spheroidality and Curvature) · #7 Nested Doll (Nesting) · #30 Flexible Shells/Thin Films (Flexible Shells and Thin Films) · #4 Asymmetry · #24 Intermediary · #26 Copying |
-| 2 | **Separation in Time** | #15 Dynamics (Dynamization) · #10 Prior Action (Preliminary Action) · #19 Periodic Action · #11 Beforehand Cushioning (In-advance Cushioning) · #16 Partial or Excessive Action (Partial or Excessive Actions) · #21 Skipping · #26 Copying · #18 Mechanical Vibration · #37 Thermal Expansion · #34 Discarding & Recovering (Discarding and Recovering) · #9 Prior Counter-Action (Preliminary Anti-action) · #20 Continuity of Useful Action |
-| 3 | **Separation on Condition** | #35 Parameter Changes · #32 Colour Changes (Color Changes) · #36 Phase Transition (Phase Transitions) · #31 Porous Materials · #38 Strong Oxidants · #39 Inert Atmosphere · #28 Mechanics Substitution · #29 Pneumatics & Hydraulics (Pneumatics and Hydraulics) |
-| 4 | **Separation between the parts and the whole** | #1 Segmentation · #3 Local Quality · #5 Combining (Merging) |
+| 1 | **Separation in Space** | #1 Segmentation · #2 Taking Away · #3 Local Conditions · #17 Transition into New Dimension · #13 The Other Way Round · #14 Curvature Increase · #7 Nesting · #30 Flexible Film or Thin Membranes · #4 Asymmetry · #24 Mediator · #26 Copying |
+| 2 | **Separation in Time** | #15 Dynamics, Adjustability · #10 Prior Action · #19 Periodic Action · #11 Beforehand Compensation · #16 Partial, Overdone or Excessive Action · #21 Rushing Through · #26 Copying · #18 Vibration · #37 Thermal Expansion · #34 Rejection and Regeneration · #9 Prior Counteraction · #20 Continuity of Useful Action |
+| 3 | **Separation on Condition** | #35 Changing Properties · #32 Optical Property Changes · #36 Phase Transition · #31 Porous Materials · #38 Use Strong Oxidizers · #39 Inert Environment · #28 Replace Mechanical System with Fields · #29 Fluid System |
+| 4 | **Separation between the parts and the whole** | #1 Segmentation · #3 Local Conditions · #5 Merging |
 | 5 | **Transition to Alternative System** | see the four sub-variants below |
-| 5.1 | Transition to Sub-System | #1 Segmentation · #25 Self-Service (Self-service) · #40 Composite Materials · #33 Homogeneity · #12 Equi-Potentiality (Equipotentiality) |
-| 5.2 | Transition to Super-System | #5 Merging · #6 Universality · #23 Feedback · #22 Blessing In Disguise |
-| 5.3 | Transition to Alternative System | #27 Cheap/Short Living (Cheap Short-living Objects) |
-| 5.4 | Transition to Inverse System | #13 Other Way Around (The Other Way Around) · #8 Counter-Weight (Anti-weight) |
+| 5.1 | Transition to Sub-System | #1 Segmentation · #25 Self Service · #40 Composite Materials · #33 Homogeneity · #12 Equipotentiality |
+| 5.2 | Transition to Super-System | #5 Merging · #6 Multi-functionality · #23 Feedback · #22 Convert Harm into Benefit |
+| 5.3 | Transition to Alternative System | #27 Cheap Short-living Objects |
+| 5.4 | Transition to Inverse System | #13 The Other Way Round · #8 Weight Compensation |
 
 The name printed in the source table is given first; the canonical name used in
 `40_Inventive_Principles_EN.md` follows in parentheses where it differs. When looking a principle

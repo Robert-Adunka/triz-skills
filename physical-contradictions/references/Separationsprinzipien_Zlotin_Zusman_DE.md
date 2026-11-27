@@ -28,15 +28,15 @@ Anforderungen und eine, die den Übergang des Systems zu etwas anderem beinhalte
 
 | # | Lösungsstrategie für physikalische Widersprüche | Entsprechende innovative Grundprinzipien (in der Reihenfolge der Quelle) |
 |---|---|---|
-| 1 | **Separation im Raum** | #1 Segmentierung (Zerlegen, Zerteilen) · #2 Abtrennung (Abtrennen) · #3 Örtliche Qualität (Lokale Eigenschaft) · #17 Höhere Dimensionen (Höhere Dimension) · #13 Funktionsumkehr · #14 Kugelähnlichkeit (Krümmung) · #7 Steckpuppe/Matrjoschka (Verschachtelung) · #30 Biegsame Hüllen / dünne Folien (Flexible Hüllen und Folien) · #4 Asymmetrie · #24 Vermittler (Mediator/Vermittler) · #26 Kopieren (Arbeiten mit Modellen oder Kopien) |
-| 2 | **Separation in der Zeit** | #15 Dynamisierung (Anpassung) · #10 Vorgezogene Wirkung (Vorgezogene Aktion) · #19 Periodische Wirkung · #11 Vorher untergelegtes Kissen (Vorbeugemaßnahme) · #16 Partielle / überschüssige Wirkung · #21 Durcheilen (Durcheilen, Überspringen) · #26 Kopieren (Arbeiten mit Modellen oder Kopien) · #18 Mechanische Schwingungen (Schwingungen) · #37 Wärmeausdehnung · #34 Beseitigung / Regenerierung (Beseitigung, Regeneration) · #9 Vorgezogene Gegenwirkung (Vorgezogene Gegenaktion) · #20 Kontinuität der Wirkprozesse (Kontinuität nützlicher Aktionen) |
-| 3 | **Separation durch Bedingungswechsel** | #35 Parameteränderung (Veränderung des Aggregatzustands) · #32 Farbänderung (Veränderung von Farbe, Durchsichtigkeit) · #36 Phasenübergänge (Anwendung von Phasenübergängen) · #31 Poröse Werkstoffe (Poröse Materialien) · #38 Starke Oxidationsmittel (Starkes Oxidationsmittel) · #39 Träge / inerte Atmosphäre (Träges Medium/inerte Atmosphäre) · #28 Ersatz mechanischer Wirkprinzipien · #29 Pneumo-/Hydrokonstruktionen (Pneumatik und Hydraulik) |
-| 4 | **Separation zwischen den Einzelteilen und der Gesamtheit** | #1 Segmentierung (Zerlegen, Zerteilen) · #3 Örtliche Qualität (Lokale Eigenschaft) · #5 Kopplung (Vereinen) |
+| 1 | **Separation im Raum** | #1 Zerlegen, Zerteilen · #2 Abtrennen · #3 Lokale Eigenschaft · #17 Höhere Dimension · #13 Funktionsumkehr · #14 Krümmung · #7 Verschachtelung · #30 Flexible Hüllen und Folien · #4 Asymmetrie · #24 Mediator, Vermittler · #26 Arbeiten mit Modellen oder Kopien |
+| 2 | **Separation in der Zeit** | #15 Anpassung · #10 Vorgezogene Aktion · #19 Periodische Wirkung · #11 Vorbeugemaßnahme · #16 Partielle oder überschüssige Wirkung · #21 Durcheilen und Überspringen · #26 Arbeiten mit Modellen oder Kopien · #18 Schwingungen · #37 Wärmeausdehnung · #34 Beseitigung und Regeneration · #9 Vorgezogene Gegenaktion · #20 Kontinuität nützlicher Aktionen |
+| 3 | **Separation durch Bedingungswechsel** | #35 Veränderung des Aggregatzustands · #32 Verändern von Farbe und Durchsichtigkeit · #36 Anwenden von Phasenübergängen · #31 Poröse Materialien · #38 Starkes Oxidationsmittel · #39 Träges Medium / inerte Atmosphäre · #28 Ersatz mechanischer Wirkprinzipien · #29 Pneumatik und Hydraulik |
+| 4 | **Separation zwischen den Einzelteilen und der Gesamtheit** | #1 Zerlegen, Zerteilen · #3 Lokale Eigenschaft · #5 Vereinen |
 | 5 | **Übergang zu einem alternativen System** | siehe die vier Untervarianten |
-| 5.1 | Wechsel zum Subsystem | #1 Segmentierung (Zerlegen, Zerteilen) · #25 Selbstbedienung (Selbstversorgung und -bedienung) · #40 Zusammengesetzte Stoffe (Verbundmaterial) · #33 Homogenität / Gleichartigkeit (Gleichartigkeit/Homogenität) · #12 Äquipotential (Äquipotentialprinzip) |
-| 5.2 | Wechsel zum Supersystem | #5 Kopplung (Vereinen) · #6 Universalität (Mehrzwecknutzung) · #23 Rückkopplung (Rückkopplung/Rückmeldung) · #22 Schädliches in Nützliches wandeln (Zulassen des Unzulässigen) |
-| 5.3 | Wechsel zu einem alternativen System | #27 Kurzlebigkeit statt Langlebigkeit (Billige Kurzlebigkeit statt teurer Langlebigkeit) |
-| 5.4 | Wechsel zum inversen System | #13 Funktionsumkehr · #8 Gegenmasse (Gegengewicht) |
+| 5.1 | Wechsel zum Subsystem | #1 Zerlegen, Zerteilen · #25 Selbstversorgung und -bedienung · #40 Verbundmaterial · #33 Gleichartigkeit bzw. Homogenität · #12 Äquipotentialprinzip |
+| 5.2 | Wechsel zum Supersystem | #5 Vereinen · #6 Mehrzwecknutzung · #23 Rückkopplung/Rückmeldung · #22 Zulassen des Unzulässigen |
+| 5.3 | Wechsel zu einem alternativen System | #27 Billige Kurzlebigkeit an Stelle teurer Langlebigkeit |
+| 5.4 | Wechsel zum inversen System | #13 Funktionsumkehr · #8 Gegengewicht |
 
 Zuerst steht die Bezeichnung aus der Quelltabelle, in Klammern die kanonische Bezeichnung aus
 `40_Innovationsprinzipien_DE.md`, sofern sie abweicht. Beim Nachschlagen immer die Nummer

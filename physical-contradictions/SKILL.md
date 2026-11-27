@@ -73,12 +73,12 @@ Work through the methods in this order; items 1–4 are the separation principle
 
 | # | Method (EN / DE) | Recommended Inventive Principles |
 |---|---|---|
-| 1 | Separation in space / Separation im Raum | #1 Segmentation · #2 Taking out · #3 Local Quality · #7 Nesting · #4 Asymmetry · #17 Another Dimension |
-| 2 | Separation in time / Separation in der Zeit | #15 Dynamization · #34 Discarding and Recovering · #10 Preliminary Action · #9 Preliminary Anti-action · #11 In-advance Cushioning |
-| 3 | Separation in relation / Separation in der Beziehung | #40 Composite Materials · #31 Porous Materials · #32 Color Changes · #3 Local Quality · #19 Periodic Action · #17 Another Dimension |
+| 1 | Separation in space / Separation im Raum | #1 Segmentation · #2 Taking Away · #3 Local Conditions · #7 Nesting · #4 Asymmetry · #17 Transition into New Dimension |
+| 2 | Separation in time / Separation in der Zeit | #15 Dynamics, Adjustability · #34 Rejection and Regeneration · #10 Prior Action · #9 Prior Counteraction · #11 Beforehand Compensation |
+| 3 | Separation in relation / Separation in der Beziehung | #40 Composite Materials · #31 Porous Materials · #32 Optical Property Changes · #3 Local Conditions · #19 Periodic Action · #17 Transition into New Dimension |
 | 4 | Separation in system level / Separation durch Systemübergang | #1 Segmentation · #5 Merging · #33 Homogeneity · #12 Equipotentiality |
-| 5 | Satisfy / Befriedigung | #36 Phase Transitions · #37 Thermal Expansion · #28 Mechanics Substitution · #35 Parameter Changes · #38 Strong Oxidants · #39 Inert Atmosphere |
-| 6 | Bypass / Umgehung | #25 Self-service · #6 Universality · #13 The Other Way Around |
+| 5 | Satisfy / Befriedigung | #36 Phase Transition · #37 Thermal Expansion · #28 Replace Mechanical System with Fields · #35 Changing Properties · #38 Use Strong Oxidizers · #39 Inert Environment |
+| 6 | Bypass / Umgehung | #25 Self Service · #6 Multi-functionality · #13 The Other Way Round |
 
 Why this order: applicability is easiest to check for space and time; space before time, because separation in time usually requires dynamization and yields more complex solutions; relation and system level often lead to very intelligent solutions but demand considerably more thinking; Bypass is the last resort, since it changes the operating principle.
 
@@ -89,11 +89,11 @@ Why this order: applicability is easiest to check for space and time; space befo
 | 1 | Separation in Space / Separation im Raum | #1 · #2 · #3 · #17 · #13 · #14 · #7 · #30 · #4 · #24 · #26 |
 | 2 | Separation in Time / Separation in der Zeit | #15 · #10 · #19 · #11 · #16 · #21 · #26 · #18 · #37 · #34 · #9 · #20 |
 | 3 | Separation on Condition / Separation durch Bedingungswechsel | #35 · #32 · #36 · #31 · #38 · #39 · #28 · #29 |
-| 4 | Separation between the parts and the whole / Separation zwischen den Einzelteilen und der Gesamtheit | #1 Segmentation · #3 Local Quality · #5 Merging |
+| 4 | Separation between the parts and the whole / Separation zwischen den Einzelteilen und der Gesamtheit | #1 Segmentation · #3 Local Conditions · #5 Merging |
 | 5.1 | Transition to Sub-System / Wechsel zum Subsystem | #1 · #25 · #40 · #33 · #12 |
 | 5.2 | Transition to Super-System / Wechsel zum Supersystem | #5 · #6 · #23 · #22 |
 | 5.3 | Transition to Alternative System / Wechsel zu einem alternativen System | #27 Cheap Short-living Objects |
-| 5.4 | Transition to Inverse System / Wechsel zum inversen System | #13 The Other Way Around · #8 Anti-weight |
+| 5.4 | Transition to Inverse System / Wechsel zum inversen System | #13 The Other Way Round · #8 Weight Compensation |
 
 Identify the applicable strategies with the questions Where? / When? / If? / Parts or whole? / Alternative system?
 
@@ -127,9 +127,9 @@ Identify the applicable strategies with the questions Where? / When? / If? / Par
 
 ## Examples
 
-**Chocolate filling.** Liqueur should be hot to reduce viscosity and speed up filling, but cold to avoid melting the chocolate shell. → Temperature SHOULD be high IN ORDER TO reduce viscosity AND SHOULD be low IN ORDER TO avoid melting the shell. Key Problem: How can we fill quickly without melting the shell? The requirements apply at different moments, so separation in time applies (IP #15 Dynamization, #10 Preliminary Action, #34 Discarding and Recovering): fill a frozen liqueur core and cast the shell around it.
+**Chocolate filling.** Liqueur should be hot to reduce viscosity and speed up filling, but cold to avoid melting the chocolate shell. → Temperature SHOULD be high IN ORDER TO reduce viscosity AND SHOULD be low IN ORDER TO avoid melting the shell. Key Problem: How can we fill quickly without melting the shell? The requirements apply at different moments, so separation in time applies (IP #15 Dynamics, Adjustability, #10 Prior Action, #34 Rejection and Regeneration): fill a frozen liqueur core and cast the shell around it.
 
-**Garage — how the justification decides.** Closed so the car stays dry, open so you can drive in: the regions do not overlap, separation in space applies (IP #1 Segmentation, #2 Taking out, #3 Local Quality) — a carport. Justified instead with "so that no thief gets to the car", the regions overlap and the carport fails. This is why the justifications must be captured before any strategy is judged.
+**Garage — how the justification decides.** Closed so the car stays dry, open so you can drive in: the regions do not overlap, separation in space applies (IP #1 Segmentation, #2 Taking Away, #3 Local Conditions) — a carport. Justified instead with "so that no thief gets to the car", the regions overlap and the carport fails. This is why the justifications must be captured before any strategy is judged.
 
 ## Reference files
 

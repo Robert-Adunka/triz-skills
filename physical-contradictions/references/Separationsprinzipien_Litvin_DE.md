@@ -17,10 +17,10 @@ Die Methode *Separation* gliedert sich in **vier Separationsprinzipien**.
 | # | Methode / Separationsprinzip | Empfohlene Innovationsprinzipien (in der Reihenfolge der Quelle) |
 |---|---|---|
 | 1 | **Separation im Raum** | #1 Zerlegen, Zerteilen · #2 Abtrennen · #3 Lokale Eigenschaft · #7 Verschachtelung · #4 Asymmetrie · #17 Höhere Dimension |
-| 2 | **Separation in der Zeit** | #15 Anpassung · #34 Beseitigung und Regeneration (Beseitigung, Regeneration) · #10 Vorgezogene Aktion · #9 Vorgezogene Gegenaktion · #11 Vorbeugemaßnahme |
-| 3 | **Separation in der Beziehung** | #40 Verbundmaterial · #31 Poröse Materialien · #32 Farbe und Durchsichtigkeit (Veränderung von Farbe, Durchsichtigkeit) · #3 Lokale Eigenschaft · #19 Periodische Wirkung · #17 Höhere Dimension |
-| 4 | **Separation durch Systemübergang** | #1 Zerlegen, Zerteilen · #5 Vereinen · #33 Gleichartigkeit bzw. Homogenität (Gleichartigkeit/Homogenität) · #12 Äquipotentialprinzip |
-| 5 | **Befriedigung** | #36 Anwendung von Phasenübergängen · #37 Wärmeausdehnung · #28 Ersatz mechanischer Wirkprinzipien · #35 Veränderung des Aggregatzustands · #38 Starkes Oxidationsmittel · #39 Träges Medium / inerte Atmosphäre |
+| 2 | **Separation in der Zeit** | #15 Anpassung · #34 Beseitigung und Regeneration · #10 Vorgezogene Aktion · #9 Vorgezogene Gegenaktion · #11 Vorbeugemaßnahme |
+| 3 | **Separation in der Beziehung** | #40 Verbundmaterial · #31 Poröse Materialien · #32 Verändern von Farbe und Durchsichtigkeit · #3 Lokale Eigenschaft · #19 Periodische Wirkung · #17 Höhere Dimension |
+| 4 | **Separation durch Systemübergang** | #1 Zerlegen, Zerteilen · #5 Vereinen · #33 Gleichartigkeit bzw. Homogenität · #12 Äquipotentialprinzip |
+| 5 | **Befriedigung** | #36 Anwenden von Phasenübergängen · #37 Wärmeausdehnung · #28 Ersatz mechanischer Wirkprinzipien · #35 Veränderung des Aggregatzustands · #38 Starkes Oxidationsmittel · #39 Träges Medium / inerte Atmosphäre |
 | 6 | **Umgehung** | #25 Selbstversorgung und -bedienung · #6 Mehrzwecknutzung · #13 Funktionsumkehr |
 
 Zuerst steht die Bezeichnung aus der Quelltabelle, in Klammern die kanonische Bezeichnung aus

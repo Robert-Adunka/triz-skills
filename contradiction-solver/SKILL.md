@@ -109,43 +109,43 @@ Example: "A boat must be wide TO prevent capsizing, AND it must be narrow TO go 
 
 | # | EN | DE |
 |---|----|----|
-| 1 | Segmentation | Zerteilen |
-| 2 | Taking out | Extraktion |
-| 3 | Local quality | Lokale Qualität |
+| 1 | Segmentation | Zerlegen, Zerteilen |
+| 2 | Taking Away | Abtrennen |
+| 3 | Local Conditions | Lokale Eigenschaft |
 | 4 | Asymmetry | Asymmetrie |
-| 5 | Merging | Zusammenführen |
-| 6 | Universality | Universalität |
-| 7 | Nested doll | Schachtelung |
-| 8 | Anti-weight | Gegengewicht |
-| 9 | Preliminary anti-action | Vorzeitige Gegenwirkung |
-| 10 | Preliminary action | Vorherige Wirkung |
-| 11 | Beforehand cushioning | Vorbeugungsmaßnahmen |
-| 12 | Equipotentiality | Äquipotentialität |
-| 13 | The other way round | Umkehrung |
-| 14 | Spheroidality — Curvature | Sphärizität |
-| 15 | Dynamics | Dynamisierung |
-| 16 | Partial or excessive action | Teil- oder Überwirkung |
-| 17 | Another dimension | Dimensionswechsel |
-| 18 | Mechanical vibration | Mechanische Schwingung |
-| 19 | Periodic action | Periodische Wirkung |
-| 20 | Continuity of useful action | Kontinuität der nützlichen Wirkung |
-| 21 | Skipping | Überspringen |
-| 22 | Blessing in disguise | Umwandlung von Nachteilen |
-| 23 | Feedback | Rückkopplung |
-| 24 | Intermediary | Vermittler |
-| 25 | Self-service | Selbstbedienung |
-| 26 | Copying | Kopieren |
-| 27 | Cheap short-living | Billige Kurzlebigkeit |
-| 28 | Mechanics substitution | Mechanikersatz |
-| 29 | Pneumatics and hydraulics | Pneumatik und Hydraulik |
-| 30 | Flexible shells and thin films | Flexible Hüllen und dünne Folien |
-| 31 | Porous materials | Poröse Materialien |
-| 32 | Color changes | Farbwechsel |
-| 33 | Homogeneity | Homogenität |
-| 34 | Discarding and recovering | Verwerfen und Wiederherstellen |
-| 35 | Parameter changes | Parameteränderung |
-| 36 | Phase transitions | Phasenübergang |
-| 37 | Thermal expansion | Wärmedehnung |
-| 38 | Strong oxidants | Starke Oxidationsmittel |
-| 39 | Inert atmosphere | Inertgas-Atmosphäre |
-| 40 | Composite materials | Verbundwerkstoffe |
+| 5 | Merging | Vereinen |
+| 6 | Multi-functionality | Mehrzwecknutzung |
+| 7 | Nesting | Verschachtelung |
+| 8 | Weight Compensation | Gegengewicht |
+| 9 | Prior Counteraction | Vorgezogene Gegenaktion |
+| 10 | Prior Action | Vorgezogene Aktion |
+| 11 | Beforehand Compensation | Vorbeugemaßnahme |
+| 12 | Equipotentiality | Äquipotentialprinzip |
+| 13 | The Other Way Round | Funktionsumkehr |
+| 14 | Curvature Increase | Krümmung |
+| 15 | Dynamics, Adjustability | Anpassung |
+| 16 | Partial, Overdone or Excessive Action | Partielle oder überschüssige Wirkung |
+| 17 | Transition into New Dimension | Höhere Dimension |
+| 18 | Vibration | Schwingungen |
+| 19 | Periodic Action | Periodische Wirkung |
+| 20 | Continuity of Useful Action | Kontinuität nützlicher Aktionen |
+| 21 | Rushing Through | Durcheilen und Überspringen |
+| 22 | Convert Harm into Benefit | Zulassen des Unzulässigen |
+| 23 | Feedback | Rückkopplung/Rückmeldung |
+| 24 | Mediator | Mediator, Vermittler |
+| 25 | Self Service | Selbstversorgung und -bedienung |
+| 26 | Copying | Arbeiten mit Modellen oder Kopien |
+| 27 | Cheap Short-living Objects | Billige Kurzlebigkeit an Stelle teurer Langlebigkeit |
+| 28 | Replace Mechanical System with Fields | Ersatz mechanischer Wirkprinzipien |
+| 29 | Fluid System | Pneumatik und Hydraulik |
+| 30 | Flexible Film or Thin Membranes | Flexible Hüllen und Folien |
+| 31 | Porous Materials | Poröse Materialien |
+| 32 | Optical Property Changes | Verändern von Farbe und Durchsichtigkeit |
+| 33 | Homogeneity | Gleichartigkeit bzw. Homogenität |
+| 34 | Rejection and Regeneration | Beseitigung und Regeneration |
+| 35 | Changing Properties | Veränderung des Aggregatzustands |
+| 36 | Phase Transition | Anwenden von Phasenübergängen |
+| 37 | Thermal Expansion | Wärmeausdehnung |
+| 38 | Use Strong Oxidizers | Starkes Oxidationsmittel |
+| 39 | Inert Environment | Träges Medium / inerte Atmosphäre |
+| 40 | Composite Materials | Verbundmaterial |

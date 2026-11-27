@@ -56,7 +56,7 @@ Widersprüche*.
 
 ## 4. Inventive Principles / Innovationsprinzipien
 
-Always cite an Inventive Principle with **number and name**, e.g. "IP #15 Dynamization" /
+Always cite an Inventive Principle with **number and name**, e.g. "IP #15 Dynamics, Adjustability" /
 „IP #15 Anpassung". Use the canonical names from `40_Inventive_Principles_EN.md` respectively
 `40_Innovationsprinzipien_DE.md`. The numbering is identical in both languages and in both source
 tables; where a source table uses a different wording, the canonical name is given in parentheses

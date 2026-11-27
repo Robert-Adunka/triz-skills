@@ -16,12 +16,12 @@ The method *Separation* is subdivided into **four separation principles**.
 
 | # | Method / separation principle | Recommended Inventive Principles (in the order given by the source) |
 |---|---|---|
-| 1 | **Separation in space** | #1 Segmentation · #2 Taking away (Separation) · #3 Local conditions (Local Quality) · #7 Nesting · #4 Asymmetry · #17 Transition into new dimension (Transition to Another Dimension) |
-| 2 | **Separation in time** | #15 Dynamics, adjustability (Dynamization) · #34 Rejection and regeneration (Discarding and Recovering) · #10 Prior action (Preliminary Action) · #9 Prior counteraction (Preliminary Anti-action) · #11 Beforehand compensation (In-advance Cushioning) |
-| 3 | **Separation in relation** | #40 Composite materials · #31 Porous materials · #32 Optical property changes (Color Changes) · #3 Local conditions (Local Quality) · #19 Periodic action · #17 Transition into new dimension (Transition to Another Dimension) |
+| 1 | **Separation in space** | #1 Segmentation · #2 Taking Away · #3 Local Conditions · #7 Nesting · #4 Asymmetry · #17 Transition into New Dimension |
+| 2 | **Separation in time** | #15 Dynamics, Adjustability · #34 Rejection and Regeneration · #10 Prior Action · #9 Prior Counteraction · #11 Beforehand Compensation |
+| 3 | **Separation in relation** | #40 Composite Materials · #31 Porous Materials · #32 Optical Property Changes · #3 Local Conditions · #19 Periodic Action · #17 Transition into New Dimension |
 | 4 | **Separation in system level** | #1 Segmentation · #5 Merging · #33 Homogeneity · #12 Equipotentiality |
-| 5 | **Satisfy** | #36 Phase transition (Phase Transitions) · #37 Thermal expansion · #28 Replace mechanical system with fields (Mechanics Substitution) · #35 Changing properties (Parameter Changes) · #38 Use strong oxidizers (Strong Oxidants) · #39 Inert environment (Inert Atmosphere) |
-| 6 | **Bypass** | #25 Self service (Self-service) · #6 Multi-functionality (Universality) · #13 The other way round (The Other Way Around) |
+| 5 | **Satisfy** | #36 Phase Transition · #37 Thermal Expansion · #28 Replace Mechanical System with Fields · #35 Changing Properties · #38 Use Strong Oxidizers · #39 Inert Environment |
+| 6 | **Bypass** | #25 Self Service · #6 Multi-functionality · #13 The Other Way Round |
 
 The name printed in the source table is given first; the canonical name used in
 `40_Inventive_Principles_EN.md` follows in parentheses where it differs. When looking a
